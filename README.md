@@ -73,6 +73,9 @@ Forecasted daily revenue for the next 30 periods remains approximately between:
 
 - 595,000
 - 641,000
+- ## Open Notebook in Google Colab
+
+https://colab.research.google.com/github/babashovaaziza/business-analytics-demand-forecasting/blob/main/BA_P1_002983.ipynb
 
 ## Author
 
